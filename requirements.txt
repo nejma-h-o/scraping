@@ -1,0 +1,28 @@
+# SEO Tools - Dependances du projet
+# Installation: pip install -r requirements.txt
+
+# Librairies principales pour le scraping web
+requests>=2.31.0         # Gestion des requetes HTTP
+beautifulsoup4>=4.14.2   # Parsing HTML et extraction de donnees
+lxml>=6.0.2             # Parser XML/HTML rapide pour BeautifulSoup
+
+# Gestion de la configuration et de l'environnement
+python-dotenv>=1.2.1     # Chargement des variables d'environnement depuis .env
+
+# Export de donnees
+pandas>=3.0.0            # Manipulation et export de donnees (CSV, Excel)
+openpyxl>=3.1.5          # Support Excel pour pandas
+
+# Validation et nettoyage de donnees
+validators>=0.35.0       # Validation d'URLs et emails
+
+# CLI et interface utilisateur
+colorama>=0.4.6          # Couleurs dans le terminal (compatible Windows)
+tqdm>=4.66.0             # Barres de progression
+
+# Gestion des logs
+colorlog>=6.10.1          # Logs colores pour meilleure lisibilite
+
+# Analyse de contenu (optionnel)
+# textstat>=0.7.3          # Calcul de lisibilite (indice Flesch)
+# langdetect>=1.0.9        # Detection automatique de langue
